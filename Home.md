@@ -1,11 +1,13 @@
 Welcome to the TFM-VIU-DeepLearning!
-##Ordename 
-##Colaborador y autor
+
+                         Maestria en Ingenieria Biomédica 
+                                    2021-2022
+
 
 
 |               Autores                 |        Correo                  |
 |---------------------------------------|--------------------------------|
 |Ing.Joseline Doménica Aguirre Cevallos | joselineaguirre0707@gmail.com  |
-|    Tutor                              |                                | 
+|                Tutor                  |                                | 
 | Dr. Altuve Paredes, Miguel Alfonso    |                                |
 |                                       |                                |
