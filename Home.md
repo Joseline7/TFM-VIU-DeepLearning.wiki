@@ -8,6 +8,6 @@ Welcome to the TFM-VIU-DeepLearning!
 |               Autores                 |        Correo                  |
 |---------------------------------------|--------------------------------|
 |Ing.Joseline Doménica Aguirre Cevallos | joselineaguirre0707@gmail.com  |
-|                Tutor                  |                                | 
-| Dr. Altuve Paredes, Miguel Alfonso    |                                |
-|                                       |                                |
+|                   Tutor               |                                | 
+|---------------------------------------|--------------------------------|
+|   Dr. Altuve Paredes, Miguel Alfonso  |                                |
